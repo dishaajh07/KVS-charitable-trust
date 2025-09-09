@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import GradientButton from "../elements/GradientButton";
-import LanguageSelector from "../elements/LanguageSelector";
+// import LanguageSelector from "../elements/LanguageSelector";
 import { useClickOutside } from "@/components/elements/useClickOutside"
 
 const Nav = () => {
@@ -55,9 +55,9 @@ const navLinks = [
             />
           </button>
         </div>
-        <div className={styles.languageWrapper}>
+        {/* <div className={styles.languageWrapper}>
           <LanguageSelector />
-        </div>
+        </div> */}
         <button className={styles.burger} onClick={toggleMenu}>
           <Image
             src={menuOpen ? "/icons/cancel.svg" : "/icons/ham-burger.svg"}
@@ -80,9 +80,9 @@ const navLinks = [
   ))}
 </nav>
       <div className={styles.actions}>
-        <div className={styles.languageWrapper}>
+        {/* <div className={styles.languageWrapper}>
           <LanguageSelector />
-        </div>
+        </div> */}
         <div className={styles.callWrapper}>
           <button className={styles.callButton}>
             <Image
